@@ -1,0 +1,35 @@
+body {
+    background-color: beige;
+    font-family: sans-serif;
+}
+.card {
+    width: 300px;
+    background-color: #faebd7;
+    padding: 20px;
+    text-align: center;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: o o 10px gray;}
+
+
+.card img {
+     border-radius: 50%;
+     margin-bottom: 15px;
+}
+.card h2 {
+    margin: 10px 0;
+}
+.card p {
+    color: gray;
+}
+.card button {
+    background-color: #6c0d7c;
+    color: #ff0000;
+    border: none;
+    padding: 10px 15px;
+     border: radius 5px; 
+     cursor: pointer;
+}
+.card button :hover{
+background-color: #b3a700;
+}
